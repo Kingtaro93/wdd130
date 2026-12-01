@@ -1,3 +1,4 @@
+/* about page */
 :root {
   --primary-color: #0f3d3e;
   --accent-color: #e07a3e;
@@ -333,5 +334,269 @@ footer .socialmedia img {
   .company-info,
   .employee-gallery {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Trips page */
+.trips-intro {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.trips-cta-box {
+  background-color: var(--background-light);
+  border: 2px solid var(--accent-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.trips-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.trip-card {
+  background-color: var(--white);
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+}
+
+.trip-card figure {
+  margin: 0;
+}
+
+.trip-card img {
+  width: 100%;
+  display: block;
+}
+
+.trip-card figcaption {
+  padding: 0.5rem 1rem;
+  background-color: var(--background-light);
+  color: var(--text-color);
+}
+
+.trip-card-body {
+  padding: 1rem;
+}
+
+.trips-table-section {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.trips-table-section table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.trips-table-section th,
+.trips-table-section td {
+  padding: 0.75rem;
+  text-align: left;
+  border: 1px solid #cccccc;
+}
+
+.trips-table-section thead th {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.trips-bottom-cta {
+  text-align: center;
+  background-color: var(--background-light);
+  padding: 2rem 1rem;
+  border-radius: 8px;
+  max-width: 1100px;
+  margin: 2rem auto;
+}
+
+@media (max-width: 768px) {
+  .trips-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .trips-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* HOME PAGE*/
+
+.home-hero {
+  position: relative;
+}
+
+.home-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background-color: var(--primary-color);
+  color: var(--white);
+  text-align: center;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.hero-text h1 {
+  color: var(--white);
+}
+
+.home-cta {
+  text-align: center;
+  background-color: var(--background-light);
+  padding: 2rem 1rem;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+.home-cta p {
+  margin: 1rem 0 1.5rem 0;
+}
+
+.home-grid-section {
+  padding: 2rem 1rem;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.home-card {
+  background-color: var(--white);
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+}
+
+.home-card figure {
+  margin: 0;
+}
+
+.home-card figure img {
+  width: 100%;
+  display: block;
+  border-radius: 8px 8px 0 0;
+}
+
+.home-card figcaption {
+  padding: 0.5rem 1rem;
+  background-color: var(--background-light);
+  color: var(--text-color);
+}
+
+.home-card-body {
+  padding: 1rem;
+}
+
+.home-card-body h3 {
+  margin-bottom: 0.5rem;
+}
+
+/* Newsletter - same as .contact-form */
+
+.newsletter {
+  background-color: var(--background-light);
+  padding: 2rem 1rem;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.newsletter p {
+  margin: 1rem 0;
+}
+
+.newsletter form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.newsletter .form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.newsletter label {
+  font-weight: 600;
+}
+
+.newsletter input {
+  padding: 0.75rem;
+  border: 1px solid #555;
+  border-radius: 6px;
+  font: inherit;
+  width: 100%;
+}
+
+.newsletter button {
+  background-color: #0b3d2e;
+  color: #ffffff;
+  border: none;
+  padding: 0.9rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.newsletter button:hover {
+  background-color: #072a1f;
+}
+
+footer .sociallinks {
+  display: flex;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+footer .sociallinks img {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text {
+    position: static;
+    border-radius: 0;
   }
 }
